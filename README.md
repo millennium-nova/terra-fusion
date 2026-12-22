@@ -89,12 +89,16 @@ If you use this code in your research, please cite our work using the following 
 
 ```bibtex
 @article{higo2025terrafusion,
-    title={TerraFusion: Joint Generation of Terrain Geometry and Texture Using Latent Diffusion Models},
-    author={Kazuki Higo and Toshiki Kanai and Yuki Endo and Yoshihiro Kanamori},
-    journal={Virtual Reality & Intelligent Hardware Journal},
-    volume={7},
-    number={6},
-    pages={560-576},
-    year={2025},
+  title = {TerraFusion: Joint generation of terrain geometry and texture using latent diffusion models},
+  journal = {Virtual Reality &amp; Intelligent Hardware},
+  volume = {7},
+  number = {6},
+  pages = {560-576},
+  year = {2025},
+  issn = {2096-5796},
+  doi = {https://doi.org/10.1016/j.vrih.2025.11.001},
+  url = {https://www.sciencedirect.com/science/article/pii/S2096579625000713},
+  author = {Kazuki HIGO and Toshiki KANAI and Yuki ENDO and Yoshihiro KANAMORI},
+  keywords = {Terrain, Texture, Heightmap, Image synthesis, Deep learning}
 }
 ```
